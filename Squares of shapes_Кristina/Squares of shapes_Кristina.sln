@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Squares of shapes_Кristina", "Squares of shapes_Кristina\Squares of shapes_Кristina.csproj", "{6C5F42E2-39F9-4F62-8E0A-CE6A69B812E9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Test_Squares of shapes_Кristina", "Test_Squares of shapes_Кristina\Test_Squares of shapes_Кristina.csproj", "{92112D56-01D0-4356-AA37-D9C870622A25}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6C5F42E2-39F9-4F62-8E0A-CE6A69B812E9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6C5F42E2-39F9-4F62-8E0A-CE6A69B812E9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6C5F42E2-39F9-4F62-8E0A-CE6A69B812E9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6C5F42E2-39F9-4F62-8E0A-CE6A69B812E9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{92112D56-01D0-4356-AA37-D9C870622A25}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{92112D56-01D0-4356-AA37-D9C870622A25}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{92112D56-01D0-4356-AA37-D9C870622A25}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{92112D56-01D0-4356-AA37-D9C870622A25}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D7C8D964-15C1-480F-9DCF-802BF1619375}
+	EndGlobalSection
+EndGlobal
